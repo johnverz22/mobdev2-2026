@@ -43,3 +43,17 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+
+/android
+/assets
+/ios
+/linux
+/macos
+/test
+/web
+/windows
+pubspec.lock
+flutter_app.iml
+.metadata
+README.md
